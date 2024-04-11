@@ -1,6 +1,26 @@
 ![Logo GK instituto-01](https://github.com/GaussKish/cursos/assets/143546663/82dfd48d-57ba-4c8d-87a3-ad14386d9412)
 
+# Inscríbete aquí:   https://forms.gle/TM7iWYrLDMrXnvFh7 
 
+# Grupo de WhatApp del curso:  https://chat.whatsapp.com/E0ts9VhxUaU5pWS2gOok8k
+
+# Día: 
+Miércoles de 19:00 a 21:00 hs 
+
+# Fechas:  
+05, 19, 26  de junio  y 03 de julio
+
+# Plataforma:  
+[Moodle. ](https://formaciongaussvirtual.edu.py/login/index.php)
+
+# Clases grabadas.
+
+# Certificación:
+ ### 40 horas.
+
+###  Tutoría personalizada.
+
+###  Soporte Técnico.
 
 # Contenido 
 
@@ -28,23 +48,6 @@ Capítulo 11 - Análisis Discriminante
 	
 Capítulo 12 - Análisis Factorial	
 
-# Día: 
-Miércoles de 19:00 a 21:00 hs 
-
-# Fechas:  
-05, 19, 26  de junio  y 03 de julio
-
-## Plataforma:  
-[Moodle. ](https://formaciongaussvirtual.edu.py/login/index.php)
-
-## Clases grabadas.
-
-## Certificación:
- 40 horas.
-
-## Tutoría personalizada.
-
-## Soporte Técnico.
 
 # Metodología Online
 
