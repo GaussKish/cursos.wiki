@@ -37,7 +37,8 @@ Miércoles de 19:00 a 21:00 hs
 
 ## Clases grabadas.
 
-## Certificación de 40 horas.
+## Certificación:
+ 40 horas.
 
 ## Tutoría personalizada.
 
