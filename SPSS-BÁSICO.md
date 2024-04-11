@@ -5,7 +5,7 @@
 # Grupo de WhatApp del curso:  https://chat.whatsapp.com/E0ts9VhxUaU5pWS2gOok8k
 
 # Día: 
-Miércoles de 19:00 a 21:00 hs 
+Jueves de 19:00 a 21:00 hs 
 
 # Fechas:  
 05, 13, 20 y 27  de junio de 2024
