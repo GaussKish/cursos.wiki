@@ -2,17 +2,28 @@ SPSS BÁSICO
 
 # Contenido 
 
-Capítulo 1 - Introducción a SPSS	
+Capítulo 1 - Introducción a SPSS
+	
 Capítulo 2 - Trabajo con Bases de Datos	
-Capítulo 3 - Análisis de Estadísticos Descriptivos	
+
+Capítulo 3 - Análisis de Estadísticos Descriptivos
+	
 Capítulo 4 - Análisis de Variables Categóricas	
-Capítulo 5 - Pruebas de Hipótesis	
-Capítulo 6 - Análisis de Varianza (ANOVA)	
+
+Capítulo 5 - Pruebas de Hipótesis
+	
+Capítulo 6 - Análisis de Varianza (ANOVA)
+	
 Capítulo 7 - Gráficos	
+
 Capítulo 8 - Análisis de Correlación	
-Capítulo 9 - Análisis de Regresión Lineal	
-Capítulo 10 - Análisis de Regresión Logística	
-Capítulo 11 - Análisis Discriminante	
+
+Capítulo 9 - Análisis de Regresión Lineal
+	
+Capítulo 10 - Análisis de Regresión Logística
+	
+Capítulo 11 - Análisis Discriminante
+	
 Capítulo 12 - Análisis Factorial	
 
 # Día: 
