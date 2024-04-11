@@ -11,7 +11,7 @@ Jueves de 19:00 a 21:00 hs
 05, 13, 20 y 27  de junio de 2024
 
 # Plataforma:  
-[Moodle. ](https://formaciongaussvirtual.edu.py/login/index.php)
+[Moodle IGK ](https://formaciongaussvirtual.edu.py/)
 
 # Clases grabadas.
 
