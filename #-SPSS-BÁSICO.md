@@ -1,6 +1,6 @@
-https://arandurapeedu-my.sharepoint.com/:i:/g/personal/gonzalezfrutos_mec_edu_py/EQhVYnWbDCZGrFW11EauL8sBanqeL27r0a1Wh_MlfhpdzA?e=sss5yb
+![Logo GK instituto-01](https://github.com/GaussKish/cursos/assets/143546663/82dfd48d-57ba-4c8d-87a3-ad14386d9412)
 
-# SPSS BÁSICO
+
 
 # Contenido 
 
