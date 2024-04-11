@@ -1,5 +1,4 @@
-
-![logoscircular-23](https://github.com/GaussKish/cursos/assets/143546663/f2ce957d-8bce-437f-8bb8-fd235623fd60)
+![spss01](https://github.com/GaussKish/cursos/assets/143546663/9af5d50c-7ff3-4b30-a5ce-d4805c2e5408)
 
 # Inscríbete aquí:   https://forms.gle/TM7iWYrLDMrXnvFh7 
 
@@ -63,3 +62,6 @@ Correo: [gausskish@gmail.com](mailto:gausskish@gmail.com)
 YouTube : [Click aquí](https://www.youtube.com/channel/UCHLd8Pt9rjvuZldJhfwEr9w)
 
 Facebook: [Click aquí](https://www.facebook.com/formaciongauss)
+
+![Logo GK instituto-01](https://github.com/GaussKish/cursos/assets/143546663/06234599-d2bd-401b-873c-7f5ad1b023c7)
+
