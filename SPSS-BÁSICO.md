@@ -8,7 +8,7 @@
 Miércoles de 19:00 a 21:00 hs 
 
 # Fechas:  
-05, 19, 26  de junio  y 03 de julio de 2024
+05, 13, 20 y 27  de junio de 2024
 
 # Plataforma:  
 [Moodle. ](https://formaciongaussvirtual.edu.py/login/index.php)
