@@ -32,21 +32,10 @@ Capítulo 3 - Análisis de Estadísticos Descriptivos
 	
 Capítulo 4 - Análisis de Variables Categóricas	
 
-Capítulo 5 - Pruebas de Hipótesis
-	
-Capítulo 6 - Análisis de Varianza (ANOVA)
-	
-Capítulo 7 - Gráficos	
+Capítulo 5 - Gráficos	
 
-Capítulo 8 - Análisis de Correlación	
+Capítulo 6 - Análisis de Correlación	
 
-Capítulo 9 - Análisis de Regresión Lineal
-	
-Capítulo 10 - Análisis de Regresión Logística
-	
-Capítulo 11 - Análisis Discriminante
-	
-Capítulo 12 - Análisis Factorial	
 
 
 # Metodología Online
