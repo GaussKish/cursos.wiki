@@ -2,9 +2,9 @@
 ## Módulo 1 - Introducción General (Prólogo)
 
 ## Módulo 2 - Introducción al Ecosis de Power BI
-TEMA 1 - ¿Qué es Inteligencia de Negocios?
-TEMA 2 - El Proceso de Inteligencia de Negocios
-TEMA 3 - El Ecosistema de Power BI
+### TEMA 1 - ¿Qué es Inteligencia de Negocios?
+### TEMA 2 - El Proceso de Inteligencia de Negocios
+### TEMA 3 - El Ecosistema de Power BI
 TEMA 4 - Power BI en Microsoft Fabric
 TEMA 5 - Licenciamiento en Power BI: Free, Pro, Premium y Capacidad
 
