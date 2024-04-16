@@ -1,3 +1,4 @@
+![](https://www.dignitae.com/wp-content/uploads/2022/01/Microsoft-Power-BI.png)
 # CONTENIDO
 ## Módulo 1 - Introducción General (Prólogo)
 
