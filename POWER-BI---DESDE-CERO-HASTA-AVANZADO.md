@@ -1,4 +1,4 @@
-![](https://www.dignitae.com/wp-content/uploads/2022/01/Microsoft-Power-BI.png)
+![](https://sap-b1-blog.com/wp-content/uploads/2018/04/powerbi-805x400.jpg)
 # CONTENIDO
 ## Módulo 1 - Introducción General (Prólogo)
 
