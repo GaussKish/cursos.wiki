@@ -1,0 +1,71 @@
+![](https://sap-b1-blog.com/wp-content/uploads/2018/04/powerbi-805x400.jpg)
+# CONTENIDO
+## Módulo 1 - Introducción General (Prólogo)
+
+## Módulo 2 - Introducción al Ecosis de Power BI
+* TEMA 1 - ¿Qué es Inteligencia de Negocios?
+* TEMA 2 - El Proceso de Inteligencia de Negocios
+* TEMA 3 - El Ecosistema de Power BI
+* TEMA 4 - Power BI en Microsoft Fabric
+* TEMA 5 - Licenciamiento en Power BI: Free, Pro, Premium y Capacidad
+
+## Módulo 3 - Instalación de Power BI y Creación de Cuenta
+* TEMA 1 - Instalación de Power BI de Escritorio desde Navegador Web
+* TEMA 2 - Instalación de Power BI de Escritorio desde la Microsoft Store
+* TEMA 3 - Creación de una Cuenta de Power BI en la Nube
+* TEMA 4 - Recomendación de Algunas Herramientas Externas
+
+## Módulo 4 - Conexión a Datos
+* TEMA 1 - Orígenes de datos en Power BI de Escritorio
+* TEMA 2 - Conexión Local con Archivo de Excel
+* TEMA 3 - Conexión de Datos en la Nube con Azure SQL Database
+* TEMA 4 - ¿Qué es el Modo Import, Direct Query y Direct Lake?
+* TEMA 5 - Creación de Archivos de Conexión .PBIDS
+
+## Módulo 5 - Herramientas de Perfil de Datos
+* TEMA 1 - Introducción a Power Query y la Necesidad de Limpieza de Datos
+* TEMA 2 - Herramientas de Perfil de Datos y Calidad de Columnas
+* TEMA 3 - Distribución de Columnas
+* TEMA 4 - Perfil de Columnas y Consideraciones
+* TEMA 5 - ¡ADVERTNCIA! Sobre la Generación de Perfil de Columnas
+* TEMA 6 - Opciones de Aplicar Cambios y Guardar Apropiadamente
+
+## Módulo 6 - Limpieza y Transformación de Datos
+* TEMA 1 - Una Metodología de Preparación de Datos y Familiarización con Power Query
+* TEMA 2 - Tratamiento de Errores, nulls y Filas Vacías, Además Filtrado Temprano
+* TEMA 3 - Opciones de Dividir Columna
+* TEMA 4 - Opciones de Reemplazar Valores
+* TEMA 5 - Transformación a Nivel de Columnas
+* TEMA 6 - Asignación de Tipo de Dato y Renombrar Columna
+* TEMA 7 - Enfoque Modular, Creación de Grupos y Documentar
+* TEMA 8 - Entendiendo y Crenado Parámetros y Deshabilitar Carga
+* TEMA 9 - Resumen de Metodología de Preparación de Datos
+
+## Módulo 7 - Operación para Restructurar Consultas (Tablas)
+* TEMA 1 - Restructurar Consultas y Transposición
+* TEMA 2 - Anulación de Dinamización
+* TEMA 3 - Columna Dinámica
+* TEMA 4 - Combinar y Tipos de Joins
+* TEMA 5 - Anexar Desde Carpeta
+* TEMA 6 - Anexar Desde Consultas
+
+## Módulo 8 - Enriqueciendo las Transformaciones con Inteligencia Artificial
+* TEMA 1 - Conclusiones con IA y Licenciamiento
+* TEMA 2 - Text Analytics
+* TEMA 3 - Función de Vision: Tag Images
+* TEMA 4 - Azure Machine Learning (Breves Comentarios)
+
+## Módulo 9 - Modelamiento de Datos y Esquema en Estrella
+* TEMA 1 - ¿Qué es el Modelamiento de Datos? y Modelamiento Vs Limpieza
+* TEMA 2 - Hechos y Dimenisones
+* TEMA 3 - Clasificación de Tablas en Hechos y Dimensiones
+* TEMA 4 - ¿Qué es el Tamaño de Grano?
+* TEMA 5 - Determinación del Tamaño de Grano Óptimo (Consideración 1 en Hechos)
+* TEMA 6 - Creación de Claves Subrogadas, Foráneas y Adaptando el Modelo (Consideración 2 en Hechos)
+* TEMA 7 - Consideraciones en Tablas de Dimensión: Tipos de Claves, Slow Change Dimension, Junk Dimension y Evitar Redundancias
+* TEMA 8 - Esquema: Estrella, Copo de Nieve y Galaxia
+* TEMA 9 - Relacionar Tablas, Tipos de Relación y Filtros Cruzado
+* TEMA 10 - Sobre el Filtro Cruzado en Ambas Direcciones
+* TEMA 11 - Copos de Nieve y Desnormalización
+* TEMA 12 - La Dimensión de Fechas y Role-playing dimensions
+
