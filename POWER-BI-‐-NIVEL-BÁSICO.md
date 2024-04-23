@@ -1,4 +1,12 @@
 ![](https://sap-b1-blog.com/wp-content/uploads/2018/04/powerbi-805x400.jpg)
+
+# Metodología del Curso
+
+* Clases Teóricas y Prácticas: Combina teoría y práctica para un aprendizaje efectivo.
+* Ejercicios Interactivos: Aplica lo aprendido con ejemplos del mundo real.
+* Proyectos Grupales: Trabaja en equipo para resolver problemas complejos con IA.
+* Asistencia Personalizada: Recibe orientación y feedback
+
 # CONTENIDO
 ## Módulo 1 - Introducción General (Prólogo)
 
