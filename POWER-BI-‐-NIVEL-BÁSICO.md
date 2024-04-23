@@ -5,7 +5,7 @@
 * Clases Teóricas y Prácticas: Combina teoría y práctica para un aprendizaje efectivo.
 * Ejercicios Interactivos: Aplica lo aprendido con ejemplos del mundo real.
 * Proyectos Grupales: Trabaja en equipo para resolver problemas complejos con IA.
-* Asistencia Personalizada: Recibe orientación y feedback
+* Asistencia Personalizada: Recibe orientación y feedback.
 
 # CONTENIDO
 ## Módulo 1 - Introducción General (Prólogo)
