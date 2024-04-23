@@ -1,5 +1,9 @@
 ![](https://sap-b1-blog.com/wp-content/uploads/2018/04/powerbi-805x400.jpg)
 
+# Descripción:
+
+Descubre cómo transformar datos en insights valiosos y tomar decisiones estratégicas basadas en información sólida. Con la combinación de la potencia de ChatGPT, Co-Pilot y Gemini, este curso te proporcionará las habilidades y herramientas necesarias para triunfar en un mundo impulsado por datos.
+
 # Metodología del Curso
 
 * Clases Teóricas y Prácticas: Combina teoría y práctica para un aprendizaje efectivo.
