@@ -81,3 +81,7 @@ Descubre cómo transformar datos en insights valiosos y tomar decisiones estrat�
 * TEMA 11 - Copos de Nieve y Desnormalización
 * TEMA 12 - La Dimensión de Fechas y Role-playing dimensions
 
+## Docente: Msc. Oscar González Frutos
+
+www.linkedin.com/in/oscar-gonzález-frutos-a7403714
+
