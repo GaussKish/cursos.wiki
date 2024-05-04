@@ -34,3 +34,7 @@
 * TEMA 13 - Elementos Influyentes Claves
 * TEMA 14 - Esquema Jerárquico
 * TEMA 15 - Creación de informe
+
+## Docente: Msc. Oscar González Frutos
+
+www.linkedin.com/in/oscar-gonzález-frutos-a7403714
