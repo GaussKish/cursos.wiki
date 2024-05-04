@@ -51,3 +51,7 @@
 * TEMA 2 - Instalación de Puerta de Enlace de Datos
 * TEMA 3 - Configuración de Orígenes
 * TEMA 4 - 'Match' de Orígenes con Conjunto de Datos y Establecer Frecuencia
+
+## Docente: Msc. Oscar González Frutos
+
+www.linkedin.com/in/oscar-gonzález-frutos-a7403714
