@@ -1,6 +1,6 @@
 ![](https://sap-b1-blog.com/wp-content/uploads/2018/04/powerbi-805x400.jpg)
 
-# ** GESTIÓN DE DATOS EMPRESARIALES  + IA con POWER BI **
+# **GESTIÓN DE DATOS EMPRESARIALES  + IA con POWER BI**
 
  **_NIVEL:  BÁSICO ‐ INTERMEDIO ‐ AVANZADO_**
 
