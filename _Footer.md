@@ -2,6 +2,6 @@
 
 Asunción - Paraguay
 
-**Teléfono:** +595976-526218
+**Teléfono:** +595976526218
 
 **Email:** gausskish@gmail.com
