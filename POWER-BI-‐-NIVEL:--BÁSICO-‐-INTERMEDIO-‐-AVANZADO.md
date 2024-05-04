@@ -11,7 +11,8 @@ Descubre cómo transformar datos en insights valiosos y tomar decisiones estrat�
 * Proyectos Grupales: Trabaja en equipo para resolver problemas complejos con IA.
 * Asistencia Personalizada: Recibe orientación y feedback.
 
-# CONTENIDO
+# BÁSICO
+
 ## Módulo 1 - Introducción General (Prólogo)
 
 ## Módulo 2 - Introducción al Ecosis de Power BI
