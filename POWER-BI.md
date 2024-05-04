@@ -15,7 +15,7 @@ Descubre cómo transformar datos en insights valiosos y tomar decisiones estrat�
 * Proyectos Grupales: Trabaja en equipo para resolver problemas complejos con IA.
 * Asistencia Personalizada: Recibe orientación y feedback.
 
-# BÁSICO
+# **BÁSICO**
 
 ## Módulo 1 - Introducción General (Prólogo)
 
@@ -86,7 +86,7 @@ Descubre cómo transformar datos en insights valiosos y tomar decisiones estrat�
 * TEMA 11 - Copos de Nieve y Desnormalización
 * TEMA 12 - La Dimensión de Fechas y Role-playing dimensions
 
-# INTERMEDIO
+# **INTERMEDIO**
 
 ## Módulo 1 - Introducción al Lenguaje DAX y Creación de Cálculos
 * TEMA 1 - Sintaxis DAX y Tipos de Cálculos
@@ -119,7 +119,7 @@ Descubre cómo transformar datos en insights valiosos y tomar decisiones estrat�
 * TEMA 14 - Esquema Jerárquico
 * TEMA 15 - Creación de informe
 
-# AVANZADO 
+# **AVANZADO **
 
 ## Módulo 1 - Lenguaje DAX Avanzado
 * TEMA 1 - Introducción a CALCULATE
