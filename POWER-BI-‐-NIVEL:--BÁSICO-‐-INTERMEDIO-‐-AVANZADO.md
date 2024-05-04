@@ -116,7 +116,7 @@ Descubre cómo transformar datos en insights valiosos y tomar decisiones estrat�
 
 # AVANZADO 
 
-## Módulo 2 - Lenguaje DAX Avanzado
+## Módulo 1 - Lenguaje DAX Avanzado
 * TEMA 1 - Introducción a CALCULATE
 * TEMA 2 - Cálculo TOPN y la Realidad de CALCULATE
 * TEMA 3 - Cálculos con Inteligencia de Tiempo: DATESYTD, DATEADD, PARALLEPERID y TOTALYTD
@@ -126,13 +126,13 @@ Descubre cómo transformar datos en insights valiosos y tomar decisiones estrat�
 
 
 
-## Módulo 4 - Analytics en Objetos Visuales
+## Módulo 2 - Analytics en Objetos Visuales
 * TEMA 1 - Analytics en Gráfico de Columnas y Barras
 * TEMA 2 - Analytics en Gráfico de Líneas
 * TEMA 3 - Buscar Anomalías
 * TEMA 4 - Analytics en Gráfico de Dispersión
 
-## Módulo 5 - Interactividad en Objetos Visuales
+## Módulo 3 - Interactividad en Objetos Visuales
 * TEMA 1 - Editar Interacciones
 * TEMA 2 - Marcadores
 * TEMA 1 - Introducción a Power BI en la Nube
@@ -146,7 +146,7 @@ Descubre cómo transformar datos en insights valiosos y tomar decisiones estrat�
 * TEMA 9 - Compartir Mediante Aplicaciones
 * TEMA 10 - Publicar en la Web y Otras Opciones para Compartir
 
-## Módulo 6 - Formas de Trabajo Colaborativo y Compartir (Power BI en la Nube)
+## Módulo 4 - Formas de Trabajo Colaborativo y Compartir (Power BI en la Nube)
 * TEMA 1 - Introducción a Power BI en la Nube
 * TEMA 2 - Publicar en Línea: Informe y Conjunto de Datos
 * TEMA 3 - Compartir con Vínculo, Métodos y Configuración
@@ -158,11 +158,11 @@ Descubre cómo transformar datos en insights valiosos y tomar decisiones estrat�
 * TEMA 9 - Compartir Mediante Aplicaciones
 * TEMA 10 - Publicar en la Web y Otras Opciones para Compartir
 
-## Módulo 16 - Seguridad de Datos con Filtros RLS
+## Módulo 5 - Seguridad de Datos con Filtros RLS
 * TEMA 1 - Introducción a los Filtros de Seguridad
 * TEMA 2 - Filtros RLS Estáticos
 
-## Módulo 17 - Actualización de Datos
+## Módulo 6 - Actualización de Datos
 * TEMA 1 - Actualización de Datos
 * TEMA 2 - Instalación de Puerta de Enlace de Datos
 * TEMA 3 - Configuración de Orígenes
