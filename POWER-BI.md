@@ -178,5 +178,5 @@ Descubre cómo transformar datos en insights valiosos y tomar decisiones estrat�
 
 ## Docente: Msc. Oscar González Frutos
 
-www.linkedin.com/in/oscar-gonzález-frutos-a7403714
-
+[www.linkedin.com/in/oscar-gonzález-frutos-a7403714
+](https://www.linkedin.com/in/oscar-gonz%C3%A1lez-frutos-a74037148/)
