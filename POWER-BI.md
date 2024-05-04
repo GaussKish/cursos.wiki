@@ -1,6 +1,8 @@
 ![](https://sap-b1-blog.com/wp-content/uploads/2018/04/powerbi-805x400.jpg)
 
-# POWER BI ‐ NIVEL:  BÁSICO ‐ INTERMEDIO ‐ AVANZADO
+# **POWER BI ‐ NIVEL:  BÁSICO ‐ INTERMEDIO ‐ AVANZADO**
+
+***
 
 # Descripción:
 
