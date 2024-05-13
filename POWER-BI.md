@@ -121,7 +121,7 @@ Descubre cómo transformar datos en insights valiosos y tomar decisiones estrat�
 * TEMA 14 - Esquema Jerárquico
 * TEMA 15 - Creación de informe
 
-# **AVANZADO **
+# **AVANZADO**
 
 ## Módulo 1 - Lenguaje DAX Avanzado
 * TEMA 1 - Introducción a CALCULATE
